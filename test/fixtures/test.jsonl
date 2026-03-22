@@ -1,0 +1,6 @@
+{"id":1,"name":"Alice","age":30,"active":true,"score":85.5,"tags":["a","b"],"meta":{"level":"admin","count":10}}
+{"id":2,"name":"Bob","age":25,"active":false,"score":92.0,"tags":["c"],"meta":{"level":"user","count":5}}
+{"id":3,"name":"Charlie","age":35,"active":true,"score":78.5,"tags":[],"meta":{"level":"admin","count":15}}
+{"id":4,"name":"Diana","age":28,"active":true,"score":88.0,"tags":["a","d"],"meta":{"level":"user","count":8}}
+invalid json line here
+{"id":5,"name":"Eve","age":null,"active":false,"score":95.5,"tags":["b","c"],"meta":{"level":"guest","count":0}}
