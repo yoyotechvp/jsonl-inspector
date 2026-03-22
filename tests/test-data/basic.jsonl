@@ -1,0 +1,5 @@
+{"time":"2026-03-22T10:00:00Z","level":"error","status":500,"message":"database connection failed","service":"api","duration":120,"success":false,"user":{"id":123,"role":"admin"}}
+{"time":"2026-03-22T10:00:03Z","level":"info","status":200,"message":"request completed","service":"api","duration":48,"success":true,"user":{"id":456,"role":"member"}}
+{"time":"2026-03-22T10:00:08Z","level":"warn","status":429,"message":"rate limit reached","service":"gateway","duration":15,"success":false,"user":{"id":789,"role":"guest"}}
+{"time":"2026-03-22T10:00:15Z","level":"error","status":503,"message":"upstream timeout","service":"gateway","duration":220,"success":false,"user":{"id":123,"role":"admin"}}
+{"time":"2026-03-22T10:00:20Z","level":"debug","status":200,"message":"cache miss","service":"worker","duration":9,"success":true,"user":{"id":321,"role":"system"}}
