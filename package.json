@@ -10,9 +10,18 @@
     "node": ">=18"
   },
   "scripts": {
-    "start": "node ./src/index.js"
+    "start": "node ./src/index.js",
+    "test": "node --test --test-reporter=spec test/**/*.test.js",
+    "test:utils": "node --test --test-reporter=spec test/utils/*.test.js",
+    "test:commands": "node --test --test-reporter=spec test/commands/*.test.js",
+    "test:integration": "node --test --test-reporter=spec test/integration.test.js",
+    "test:coverage": "c8 --reporter=text --reporter=lcov npm test",
+    "test:coverage:html": "c8 --reporter=html npm test"
   },
   "dependencies": {
     "commander": "^14.0.0"
+  },
+  "devDependencies": {
+    "c8": "^11.0.0"
   }
 }
