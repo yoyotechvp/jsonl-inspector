@@ -65,7 +65,7 @@ function parseLiteral(value) {
   return normalized;
 }
 
-function compareValues(left, operator, right) {
+export function compareValues(left, operator, right) {
   switch (operator) {
     case "=":
       return left === right;

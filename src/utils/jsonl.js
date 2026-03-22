@@ -58,23 +58,6 @@ export function createJsonLineWriter(output, { pretty = false } = {}) {
   };
 }
 
-function createInputStream(input) {
-  if (input) {
-    if (!fs.existsSync(input)) {
-      throw new Error(`Input file not found: ${input}`);
-    }
-
-    return fs.createReadStream(input, { encoding: "utf8" });
-  }
-
-  if (process.stdin.isTTY) {
-    throw new Error("No input provided. Pass a file path or pipe JSONL data via stdin.");
-  }
-
-  process.stdin.setEncoding("utf8");
-  return process.stdin;
-}
-
 export function writeProcessingSummary(output, { title, actionLabel, count, invalidJsonCount }) {
   const lines = [
     "",
@@ -108,7 +91,24 @@ export function forwardSummaries(output, summaries) {
   }
 }
 
-function parseSummaryLine(line) {
+export function createInputStream(input) {
+  if (input) {
+    if (!fs.existsSync(input)) {
+      throw new Error(`Input file not found: ${input}`);
+    }
+
+    return fs.createReadStream(input, { encoding: "utf8" });
+  }
+
+  if (process.stdin.isTTY) {
+    throw new Error("No input provided. Pass a file path or pipe JSONL data via stdin.");
+  }
+
+  process.stdin.setEncoding("utf8");
+  return process.stdin;
+}
+
+export function parseSummaryLine(line) {
   try {
     return JSON.parse(line.slice(SUMMARY_PREFIX.length));
   } catch {

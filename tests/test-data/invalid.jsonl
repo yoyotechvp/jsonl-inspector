@@ -1,0 +1,6 @@
+{"time":"2026-03-22T10:00:00Z","level":"error","status":500,"message":"valid json"}
+not-a-valid-json-line
+{"time":"2026-03-22T10:00:03Z","level":"info","status":200,"message":"another valid json"}
+{broken-json
+{"incomplete": true
+{"time":"2026-03-22T10:00:08Z","level":"warn","status":429,"message":"third valid json"}
