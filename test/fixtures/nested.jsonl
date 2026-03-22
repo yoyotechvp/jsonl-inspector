@@ -1,0 +1,4 @@
+{"user":{"id":1,"profile":{"name":"Alice","age":30}},"score":100}
+{"user":{"id":2,"profile":{"name":"Bob","age":25}},"score":85}
+{"user":{"id":3,"profile":{"name":"Charlie","age":35}},"score":92}
+{"user":{"id":4,"profile":{"name":"Diana","age":28}},"score":78}

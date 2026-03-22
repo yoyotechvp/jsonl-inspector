@@ -1,0 +1,3 @@
+{"str":"hello","num":42,"float":3.14,"bool":true,"nullVal":null,"arr":[1,2,3],"obj":{"a":1}}
+{"str":"world","num":-10,"float":-2.5,"bool":false,"nullVal":null,"arr":[],"obj":{}}
+{"str":"","num":0,"float":0,"bool":true,"nullVal":null,"arr":[null],"obj":{"nested":"value"}}
